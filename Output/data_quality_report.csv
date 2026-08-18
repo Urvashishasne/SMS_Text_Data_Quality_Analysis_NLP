@@ -1,0 +1,11 @@
+Metric,Value
+Original Records,5572
+Exact Duplicates Removed,403
+Final Records,5169
+Missing Labels,0
+Missing Messages,0
+Empty Messages,0
+Ham Records,4516
+Spam Records,653
+Duplicate Messages,0
+Empty After Preprocessing,7
