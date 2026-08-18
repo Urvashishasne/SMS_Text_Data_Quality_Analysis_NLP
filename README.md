@@ -1,4 +1,5 @@
-# SMS_Text_Data_Quality_Analysis_NLP
+# Text-Data-Annotation-Quality-Analysis_NLP
+
 
 A Python-based project for quality analysis, preprocessing, and NLP classification of labeled SMS text data.
 The project demonstrates a complete workflow from raw text data quality checks to preprocessing, TF-IDF feature extraction, machine learning classification, and structured reporting.
